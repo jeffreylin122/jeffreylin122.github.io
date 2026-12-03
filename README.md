@@ -1,6 +1,6 @@
 # Zihang Lin
 
-Personal homepage and photography gallery: [jeffreylin122.github.io/jeffrey_homepage](https://jeffreylin122.github.io/jeffrey_homepage/).
+Personal homepage and photography gallery: [jeffreylin122.github.io](https://jeffreylin122.github.io/).
 
 This is a static site built with HTML, CSS, and JavaScript. It is based on the [Luka Homepage Template](https://github.com/wzsyyh/luka-homepage-template).
 
