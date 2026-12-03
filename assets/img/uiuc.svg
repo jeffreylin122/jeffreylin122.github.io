@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="University of Illinois Urbana-Champaign icon">
+  <rect width="64" height="64" rx="14" fill="#13294b"/>
+  <path d="M16 12h32v9h-6c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h6v9H16v-9h6c1.1 0 2-.9 2-2V23c0-1.1-.9-2-2-2h-6z" fill="#fa5b2a" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+</svg>
