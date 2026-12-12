@@ -18,36 +18,7 @@ body.theme-luka *::after {
   box-sizing: border-box;
 }
 
-:root {
-  --luka-bg: #FFFDF5;
-  --luka-text: #3d3929;
-  --luka-accent: #c2714f;
-  --luka-secondary: #8c8577;
-  --luka-border: rgba(194, 113, 79, 0.2);
-  --luka-shadow: rgba(194, 113, 79, 0.15);
-  --luka-social-bg: #ffffff;
-  --luka-social-text: #8b7355;
-  --luka-footer-border: rgba(194, 113, 79, 0.15);
-  --luka-accent-soft: rgba(194, 113, 79, 0.12);
-  --luka-social-shadow: rgba(61, 57, 41, 0.08);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --luka-bg: #000000;
-    --luka-text: #d9d6ce;
-    --luka-accent: #B57743;
-    --luka-secondary: #b9b7af;
-    --luka-border: rgba(217, 214, 206, 0.16);
-    --luka-shadow: rgba(0, 0, 0, 0.45);
-    --luka-social-bg: #1d231c;
-    --luka-social-text: #d9d6ce;
-    --luka-footer-border: rgba(217, 214, 206, 0.12);
-    --luka-accent-soft: rgba(181, 119, 67, 0.16);
-    --luka-social-shadow: rgba(0, 0, 0, 0.3);
-  }
-}
-
+:root,
 [data-theme="dark"] {
   --luka-bg: #000000;
   --luka-text: #d9d6ce;

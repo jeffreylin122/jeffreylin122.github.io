@@ -15,7 +15,7 @@
   <script src="https://kit.fontawesome.com/a860a211d3.js" crossorigin="anonymous"></script>
 
   <link rel="stylesheet" href="assets/css/font_sans_serif.css">
-  <link rel="stylesheet" href="assets/css/theme-luka.css?v=20261126-footer">
+  <link rel="stylesheet" href="assets/css/theme-luka.css?v=20261213-dark-default">
 </head>
 <body class="theme-luka">
   <nav class="top-nav">
@@ -30,7 +30,7 @@
         <a class="nav-link" href="education.html">Education</a>
         <a class="nav-link" href="gallery.html">Gallery</a>
         <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
-          <i class="fa-solid fa-moon"></i>
+          <i class="fa-solid fa-sun"></i>
         </button>
       </div>
     </div>
@@ -40,7 +40,7 @@
     <header class="sidebar">
       <div class="profile-card">
         <a class="image avatar" href="#about" aria-label="About Zihang Lin">
-          <img src="assets/img/portrait-display.jpg" alt="Zihang Lin">
+          <img src="assets/img/portrait-display.jpg?v=20261213" alt="Zihang Lin">
         </a>
 
         <h1 class="site-name">Zihang Lin</h1>
@@ -98,8 +98,7 @@
       }
 
       const savedTheme = localStorage.getItem('theme');
-      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      setTheme(savedTheme ? savedTheme === 'dark' : prefersDark);
+      setTheme(savedTheme !== 'light');
 
       themeToggle.addEventListener('click', function() {
         const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
